@@ -1,7 +1,11 @@
 target/
+.git/
+.github/
+.vscode/
+.impeccable/
 .mvn/
 mvnw
 mvnw.cmd
 .gitignore
-.github/
-.vscode/
+*.md
+docker-compose.yml
